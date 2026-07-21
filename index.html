@@ -5,6 +5,27 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Dashboard | Casa de Sensores</title>
+    <script>
+      ;(() => {
+        const claveTema = 'casa-sensores:tema'
+        let temaGuardado = null
+
+        try {
+          temaGuardado = window.localStorage.getItem(claveTema)
+        } catch {
+          // La preferencia del sistema sigue disponible cuando el almacenamiento está bloqueado.
+        }
+
+        const tema =
+          temaGuardado === 'claro' || temaGuardado === 'oscuro'
+            ? temaGuardado
+            : window.matchMedia('(prefers-color-scheme: dark)').matches
+              ? 'oscuro'
+              : 'claro'
+
+        document.documentElement.dataset.tema = tema
+      })()
+    </script>
   </head>
   <body>
     <div id="app"></div>

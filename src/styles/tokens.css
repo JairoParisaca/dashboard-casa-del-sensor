@@ -1,0 +1,21 @@
+:root {
+  --fuente-base: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --espacio-1: 0.25rem;
+  --espacio-2: 0.5rem;
+  --espacio-3: 0.75rem;
+  --espacio-4: 1rem;
+  --espacio-5: 1.25rem;
+  --espacio-6: 1.5rem;
+  --espacio-7: 2rem;
+  --espacio-8: 2.5rem;
+  --espacio-9: 3rem;
+  --espacio-10: 4rem;
+  --radio-control: 0.75rem;
+  --radio-medio: 1rem;
+  --radio-completo: 999px;
+  --altura-control: 3.25rem;
+  --duracion-corta: 160ms;
+  --capa-barra-superior: 20;
+  --capa-menu: 35;
+  --capa-sidebar: 40;
+}
